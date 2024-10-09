@@ -1,7 +1,7 @@
 # Initiative: User Authentication System
 
 ## Description
-The user authentication system will allow users to securely register and log in to the fitness website. The system ensures that users can access their accounts, securely store credentials, and retrieve passwords if needed. This system will also allow user role identification for different service levels (basic, premium).
+As a user authentication system will allow users to securely register and log in to the fitness website. The system ensures that I can access my accounts, securely store credentials, and retrieve passwords if needed. This system will also allow me to use identification for different service levels (basic, premium).
 
 ---
 
